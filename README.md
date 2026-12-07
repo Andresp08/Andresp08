@@ -67,9 +67,9 @@ public record Andres(String role, String base, List<String> stack) {
 <!-- WEATHER:START -->
 | 🌧️ Condition | 🌡️ Temp | 🤔 Feels like | 💧 Humidity | 💨 Wind | 🌅 Sunrise | 🌇 Sunset |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Light Rain | 20°C | 21°C | 93% | 0.1 m/s | 05:51 | 17:36 |
+| Light Rain | 19°C | 19°C | 94% | 0.6 m/s | 05:51 | 17:36 |
 
-<sub>📍 San Gil · last updated Sunday, 06 Dec 2026 at 18:56 (auto-refreshed every 6h by GitHub Actions)</sub>
+<sub>📍 San Gil · last updated Monday, 07 Dec 2026 at 02:01 (auto-refreshed every 6h by GitHub Actions)</sub>
 <!-- WEATHER:END -->
 
 </div>
